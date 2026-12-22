@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>わたしの佐賀ガイド</title>
+<style>
+  body { margin: 0; background: #f3f8fa; color: #17303d; line-height: 1.8;
+         font-family: "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif; }
+  header { background: #0b5570; color: #fff; padding: 40px 20px; text-align: center; }
+  header h1 { font-size: 2.4rem; margin: 0; }
+  nav { text-align: center; padding: 12px; background: #ffd95a; }
+  nav a { margin: 0 10px; color: #17303d; display: inline-block; }
+  main { max-width: 720px; margin: auto; padding: 0 20px; }
+  h2 { color: #0b5570; border-bottom: 4px solid #ffd95a; margin-top: 40px; }
+  img { max-width: 100%; border-radius: 8px; }
+  table { width: 100%; border-collapse: collapse; background: #fff; }
+  th, td { border: 1px solid #9bb8c4; padding: 8px; text-align: left; }
+  th { background: #d8ebf2; }
+  .big { font-size: 1.6rem; color: #c0392b; font-weight: bold; }
+  .small { font-size: 0.85rem; color: #5b6f79; }
+  details { background: #fff; padding: 10px 14px; margin-bottom: 8px; }
+  footer { text-align: center; padding: 30px; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>わたしの佐賀ガイド</h1>
+  <p>佐賀出身の大学生がすすめる、地元の楽しみ方</p>
+</header>
+
+<nav>
+  <a href="#profile">自己紹介</a>
+  <a href="#food">好きな食べ物</a>
+  <a href="#spot">おすすめの場所</a>
+  <a href="#links">リンク</a>
+</nav>
+
+<main>
+  <h2 id="profile">自己紹介</h2>
+  <p>こんにちは！佐賀県出身のしがない大学生です。</p>
+  <p class="big">佐賀の魅力をたくさん知ってほしいです！</p>
+  <p class="small">※最後まで読んでもらえるとうれしいです。</p>
+   
+
+  <!-- 画像 -->
+  <img src="images/photo.jpg" alt="" width="360">
+
+  <h2 id="food">好きな食べ物</h2>
+  <ul>
+    <li>呼子のイカ</li>
+    <li>佐賀牛</li>
+    <li>シシリアンライス</li>
+  </ul>
+
+  <h2 id="spot">おすすめの場所</h2>
+  <table>
+    <tr><th>場所</th><th>楽しみ方</th><th>おすすめ度</th></tr>
+    <tr><td>吉野ヶ里歴史公園</td><td>弥生時代の暮らしを知る</td><td>★★★★★</td></tr>
+    <tr><td>祐徳稲荷神社</td><td>参拝と景色を楽しむ</td><td>★★★★★</td></tr>
+    <tr><td>嬉野温泉</td><td>温泉と嬉野茶</td><td>★★★★☆</td></tr>
+  </table>
+
+  <h2>ひとことクイズ</h2>
+  <details>
+    <summary>日本の磁器発祥の地とされる佐賀の町は？（押すと答え）</summary>
+    <p>有田町です。有田焼で有名です。</p>
+  </details>
+
+  <h2 id="links">リンク</h2>
+  <ul>
+    <li><a href="https://www.pref.saga.lg.jp/" target="_blank">佐賀県のホームページ</a></li>
+    <li><a href="https://www.yoshinogari.jp/" target="_blank">吉野ヶ里歴史公園</a></li>
+  </ul>
+</main>
+
+<footer><a href="#">ページの先頭へ戻る</a></footer>
+
+</body>
+</html>
